@@ -49,6 +49,7 @@ Software, engines, and graphics suites optimized for technical illustrations, ma
 - [Mermaid](https://github.com/mermaid-js/mermaid) — JavaScript-based diagramming and charting tool that uses Markdown-inspired text definitions to generate complex educational flowcharts.
 - [MathJax](https://github.com/mathjax/MathJax) — Open-source JavaScript display engine for LaTeX, MathML, and AsciiMath notation across digital learning platforms.
 - [Excalidraw](https://github.com/excalidraw/excalidraw) — Virtual whiteboard tool with a hand-drawn feel, ideal for sketching diagrams and visual explanations.
+- [DrawMini](https://drawmini.com) - Free browser version of Paint 11 for people without Windows, with no account or tracking, local saving, PNG export and layered projects.
 
 ## Open Educational Resources (OER)
 
