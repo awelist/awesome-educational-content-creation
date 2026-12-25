@@ -40,6 +40,7 @@ Tools and engines for developing diagnostic tests, interactive quizzes, and auto
 - [QTI (Question & Test Interoperability) Engine](https://github.com/IMSGlobal) — Open data model and tools for creating standardized, platform-independent assessment items.
 - [Quizdown](https://github.com/vhesener/quizdown) — Lightweight tool for generating interactive SVG and HTML quizzes directly from Markdown files.
 - [Formative Assessment Templates](https://github.com/formative) — Open repository of digital rubrics, diagnostic templates, and student feedback loops.
+- [Cotton for Educational Creators](https://www.heycotton.app/for/educational-creators) — AI Chrome extension for educational content creators: a page that teaches out loud, a quiz that marks itself, and a podcast of your notes.
 
 ## Instructional Media & Diagramming
 
